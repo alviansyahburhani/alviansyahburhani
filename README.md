@@ -28,7 +28,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
 
-<h2 align="center">🧙♂️ Tech Stack</h2>
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
