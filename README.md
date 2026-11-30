@@ -1,30 +1,32 @@
-<div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:6a11cb&height=140&section=header" width="100%"/>
-Hi, I'm Alvian 👋
+```text
+            :--:::::-:-:.               alviansyahburhani@github ────────────────────────────────
+           :--:::::::::::::.
+      ::-.:::..........:-::...          OS: ............................................ Windows
+    :--:..:::-==-:-=-::-..::...         Uptime: .......................................... 22 yo
+   ..::.:+#%%@@@@%%@%%%#+=:.:...        Host: ............................ BPS Kabupaten Soppeng
+   ....=%%%%%%%%%%%%%%%####-.:::        Kernel: ..................... Intern / Humas & Developer
+   .:.:%##%%@@@%%%%%%%%%###+::..        IDE: ............................. VS Code, Antigravity
+   ::::%%%#%@@@@@@@@@@@%####-..
+    :-#%+****#%@@@@@#+***+=*#-.       
+     :@#*##%***#%%%**###%#*+%-          Languages.Real: .................. Indonesian, English
+    #-#%%+**-%#%%@%##@=-*-*##-*         Hobbies: ....................... Building Web Interfaces
+    %=*%@@@@%@@%%%#*@@%@@@@%*=#
+     +*%@@@@@@%%%@%#*%@@@@@%*=          - Contact ──────────────────────────────────────────────
+     #+#%@@@@*##%@#*#+#@@@%#+*          Email: ....................... alvianburhani00@gmail.com
+       ##%%%%@@%%%%#%@%%%%#*+           LinkedIn: ......................... in/alviansyahburhani
+       ###%%#+*##****++#%#*#            GitHub: .................. github.com/alviansyahburhani
+         #%%%%*##*##**%%#**
+         ++#%%@@%%%%%%##++              - GitHub Stats ─────────────────────────────────────────
+         *++**##%%%%#*++=*              Repos: ............ <count> | Stars: ........... <count>
+          #****+++++++++*               Commits: .......... <count> | Followers: ....... <count>
+           *########**#*                Lines of Code: .... <count> ( <added>++, <deleted>-- )
+              %#%####
+```
 
-Frontend Web Developer  ·  Machine Learning Enthusiast
 
 <br/>
 
-<a href="https://porto-alvian.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6a11cb?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/alvian-syah-burhani"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://www.instagram.com/alvianburhani"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a> <a href="mailto:1058411103522@student.unismuh.ac.id"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-
-</div> <br/> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/> <h2 align="center">💡 What I Do</h2> <div align="center">
-
-<i>Saya Frontend Developer yang bertugas menghadirkan <b>keindahan</b> dan <b>kenyamanan</b><br/>di setiap website yang saya buat.</i>
-
-<br/>
-
-🎨 Keindahan — antarmuka yang rapi, konsisten, dan enak dipandang
-
-🧩 Kenyamanan — pengalaman yang responsif dan mudah digunakan
-
-🤖 Machine Learning — eksplorasi AI dan data science
-
-</div> <br/>
-location : Makassar, Indonesia
-education: Teknik Informatika, Universitas Muhammadiyah Makassar
-focus    : Frontend Web & Machine Learning
-open_to  : Open source ML · Full-time · Magang · Freelance
-<br/> <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/> <h2
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
 
 <h2 align="center">🧙‍♂️ Tech Stack</h2>
 
@@ -59,8 +61,6 @@ open_to  : Open source ML · Full-time · Magang · Freelance
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
 
 <h2 align="center">📁 Featured Projects</h2>
-
-<!-- Ganti placeholder dengan proyek terbaikmu: nama, satu kalimat deskripsi, tech, dan link. -->
 
 <div align="center">
 
