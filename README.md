@@ -8,8 +8,8 @@
    .:.:%##%%@@@%%%%%%%%%###+::..        IDE: ............................. VS Code, Antigravity
    ::::%%%#%@@@@@@@@@@@%####-..
     :-#%+****#%@@@@@#+***+=*#-.       
-     :@#*##%***#%%%**###%#*+%-          Languages.Real: .................. Indonesian, English
-    #-#%%+**-%#%%@%##@=-*-*##-*         Hobbies: ....................... Building Web Interfaces
+     :@#*##%***#%%%**###%#*+%-          Languages.Real: .................... Indonesian, English
+    #-#%%+**-%#%%@%##@=-*-*##-*         Hobbies: ............................. UI & UX, Frontend
     %=*%@@@@%@@%%%#*@@%@@@@%*=#
      +*%@@@@@@%%%@%#*%@@@@@%*=          - Contact ──────────────────────────────────────────────
      #+#%@@@@*##%@#*#+#@@@%#+*          Email: ....................... alvianburhani00@gmail.com
@@ -56,59 +56,6 @@
 
 </div>
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
-
-<h2 align="center">📁 Featured Projects</h2>
-
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Nama Proyek 1</b><br/>
-      <sub>Satu kalimat: masalah apa yang diselesaikan.</sub><br/><br/>
-      <code>React</code> <code>Tailwind</code><br/><br/>
-      <a href="#">Demo</a> · <a href="#">Repo</a>
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Nama Proyek 2</b><br/>
-      <sub>Satu kalimat: masalah apa yang diselesaikan.</sub><br/><br/>
-      <code>Python</code> <code>scikit-learn</code><br/><br/>
-      <a href="#">Repo</a>
-      <br/><br/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Nama Proyek 3</b><br/>
-      <sub>Satu kalimat: masalah apa yang diselesaikan.</sub><br/><br/>
-      <code>JavaScript</code> <code>CSS</code><br/><br/>
-      <a href="#">Demo</a> · <a href="#">Repo</a>
-      <br/><br/>
-    </td>
-    <td width="50%" valign="top">
-      <br/>
-      <b>Nama Proyek 4</b><br/>
-      <sub>Satu kalimat: masalah apa yang diselesaikan.</sub><br/><br/>
-      <code>Python</code> <code>Pandas</code><br/><br/>
-      <a href="#">Repo</a>
-      <br/><br/>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
-
 <h2 align="center">✨ GitHub Stats</h2>
 
 <div align="center">
@@ -119,12 +66,4 @@
 
 </div>
 
-<br/>
 
-<div align="center">
-
-<i>Terima kasih sudah mampir! Silakan hubungi saya untuk berkolaborasi 🚀</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:0e75b6&height=100&section=footer" width="100%"/>
-
-</div>
