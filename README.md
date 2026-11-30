@@ -17,9 +17,9 @@
        ###%%#+*##****++#%#*#            GitHub: .................. github.com/alviansyahburhani
          #%%%%*##*##**%%#**
          ++#%%@@%%%%%%##++              - GitHub Stats ─────────────────────────────────────────
-         *++**##%%%%#*++=*              Repos: ............ <count> | Stars: ........... <count>
-          #****+++++++++*               Commits: .......... <count> | Followers: ....... <count>
-           *########**#*                Lines of Code: .... <count> ( <added>++, <deleted>-- )
+         *++**##%%%%#*++=*              Repos: ................ 36 | Stars: .................. 2
+          #****+++++++++*               Commits: ............. 305 | Followers: .............. 4
+           *########**#*                Lines of Code: ... 136,206 ( 158,420++, 22,214-- )
               %#%####
 ```
 
@@ -28,7 +28,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
 
-<h2 align="center">🧙‍♂️ Tech Stack</h2>
+<h2 align="center">🧙♂️ Tech Stack</h2>
 
 <div align="center">
 
@@ -56,7 +56,7 @@
 
 </div>
 
-<h2 align="center">✨ GitHub Stats</h2>
+<h2 align="center"> Stats Language Programing</h2>
 
 <div align="center">
 
@@ -65,5 +65,3 @@
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alviansyahburhani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="160"/>
 
 </div>
-
-
