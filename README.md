@@ -25,11 +25,5 @@
 
 
 <br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0e75b6,100:6a11cb&height=2" width="100%"/>
-
-<img src="https://github-stats-extended.vercel.app/api?username=alviansyahburhani&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="160"/>
-&nbsp;
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alviansyahburhani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="160"/>
-
 </div>
