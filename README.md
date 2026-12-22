@@ -22,8 +22,3 @@
            *########**#*                Lines of Code: ... 136,206 ( 158,420++, 22,214-- )
               %#%####
 ```
-
-
-<br/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=alviansyahburhani&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="160"/>
-</div>
